@@ -1,0 +1,97 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+
+  "provider": {
+    "openagentic": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "OpenAgentic",
+
+      "options": {
+        "baseURL": "https://openagentic.id/api/v1",
+        "apiKey": "{env:OPENAGENTIC_API_KEY}"
+      },
+
+      "models": {
+        "gpt-6-astra": {
+          "name": "GPT 6 Astra (Codex)",
+          "limit": {
+            "context": 1000000,
+            "output": 32768
+          }
+        },
+
+        "gpt-6.1-sol": {
+          "name": "GPT 6.1 Sol (Codex)",
+          "limit": {
+            "context": 1000000,
+            "output": 32768
+          }
+        },
+
+        "gpt-6-luna": {
+          "name": "GPT 6 Luna",
+          "limit": {
+            "context": 1000000,
+            "output": 32768
+          }
+        },
+
+        "claude-opus-5.5": {
+          "name": "Claude Opus 5.5",
+          "limit": {
+            "context": 1000000,
+            "output": 32768
+          }
+        },
+
+        "claude-opus-4.8-thinking": {
+          "name": "Claude Opus 4.8 Thinking",
+          "limit": {
+            "context": 1000000,
+            "output": 32768
+          }
+        },
+
+        "deepseek-v4-pro": {
+          "name": "DeepSeek V4 Pro",
+          "limit": {
+            "context": 1000000,
+            "output": 32768
+          }
+        },
+
+        "deepseek-v4.1-flash": {
+          "name": "DeepSeek V4.1 Flash",
+          "limit": {
+            "context": 1000000,
+            "output": 32768
+          }
+        },
+
+        "qwen3.8-max": {
+          "name": "Qwen3.8 Max",
+          "limit": {
+            "context": 1000000,
+            "output": 32768
+          }
+        },
+
+        "kimi-k3-high": {
+          "name": "Kimi K3 High",
+          "limit": {
+            "context": 1000000,
+            "output": 32768
+          }
+        },
+
+        "grok-4.7": {
+          "name": "Grok 4.7",
+          "limit": {
+            "context": 500000,
+            "output": 32768
+          }
+        }
+      }
+    }
+  }
+}
