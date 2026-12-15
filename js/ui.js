@@ -102,7 +102,10 @@
         var currentId = null;
 
         navLinks.forEach(function (link) {
-            var id = (link.getAttribute('href') || '').replace('#', '');
+            var href = link.getAttribute('href') || '';
+            /* Lewati link ke halaman lain (contoh: portofolio.html) */
+            if (href.charAt(0) !== '#') return;
+            var id = href.replace('#', '');
             var section = id ? document.getElementById(id) : null;
             if (section && section.offsetTop <= probe) {
                 currentId = id;
@@ -121,7 +124,9 @@
         }
 
         navLinks.forEach(function (link) {
-            if (link.getAttribute('href') === '#' + currentId) {
+            var href = link.getAttribute('href') || '';
+            if (href.charAt(0) !== '#') return;
+            if (href === '#' + currentId) {
                 link.classList.add('active');
             } else {
                 link.classList.remove('active');
@@ -130,7 +135,9 @@
 
         /* Sinkronkan bottom tab bar dengan section yang sedang dilihat */
         tabItems.forEach(function (item) {
-            var isActive = item.getAttribute('href') === '#' + currentId;
+            var href = item.getAttribute('href') || '';
+            if (href.charAt(0) !== '#') return;
+            var isActive = href === '#' + currentId;
             item.classList.toggle('is-active', isActive);
             if (isActive) {
                 item.setAttribute('aria-current', 'page');
