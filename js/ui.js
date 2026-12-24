@@ -343,18 +343,26 @@
                 return;
             }
 
-            var text = 'Halo Aqivion Nova Tech,%0A%0A' +
-                'Nama: ' + encodeURIComponent(nama.value.trim()) + '%0A' +
-                'Kontak: ' + encodeURIComponent(kontak.value.trim()) + '%0A' +
-                'Layanan: ' + encodeURIComponent(layanan.value) + '%0A%0A' +
-                'Pesan:%0A' + encodeURIComponent(pesan.value.trim());
+            var message = 'Halo Aqivion Nova Tech,\n\n' +
+                'Nama: ' + nama.value.trim() + '\n' +
+                'Kontak: ' + kontak.value.trim() + '\n' +
+                'Layanan: ' + layanan.value + '\n\n' +
+                'Pesan:\n' + pesan.value.trim();
 
-            var waUrl = 'https://wa.me/6285113596004?text=' + text;
-            var waWin = window.open(waUrl, '_blank');
-            if (waWin) {
-                waWin.opener = null;
-            } else {
+            var waUrl = 'https://wa.me/6285113596004?text=' + encodeURIComponent(message);
+            var waFallback = document.getElementById('waFallback');
+            if (waFallback) waFallback.href = waUrl;
+
+            var isMobile = /Android|iPhone|iPad|iPod|IEMobile|Opera Mini|Mobile/i.test(navigator.userAgent || '');
+            if (isMobile) {
                 window.location.href = waUrl;
+            } else {
+                var waWin = window.open(waUrl, '_blank');
+                if (waWin) {
+                    try { waWin.opener = null; } catch (err) {}
+                } else {
+                    window.location.href = waUrl;
+                }
             }
 
             if (formSuccess) formSuccess.hidden = false;

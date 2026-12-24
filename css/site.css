@@ -231,6 +231,7 @@ a:focus-visible,.btn:focus-visible,.navbar__toggle:focus-visible,.scroll-top:foc
 .form-success{display:flex;align-items:center;gap:var(--space-md);padding:var(--space-lg);background:rgba(118,185,0,0.08);border:1px solid var(--primary);border-radius:var(--radius-field);color:var(--ink);font-size:14px;font-weight:400}
 .form-success[hidden]{display:none}
 .form-success svg circle,.form-success svg path{stroke:var(--primary)}
+.form-success a{color:var(--primary);font-weight:700;text-decoration:underline;text-underline-offset:2px}
 
 /* Contact Info */
 .kontak__info{display:flex;flex-direction:column;gap:0}
