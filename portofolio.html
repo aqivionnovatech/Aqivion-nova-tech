@@ -31,21 +31,22 @@
 
     <link rel="canonical" href="https://aqivionnovatech.github.io/portofolio.html">
 
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000000'/%3E%3Crect x='6' y='6' width='8' height='8' fill='%2376b900'/%3E%3Crect x='18' y='18' width='8' height='8' fill='%2376b900'/%3E%3C/svg%3E">
-    <link rel="apple-touch-icon" href="og-image.png">
+    <link rel="icon" type="image/png" href="images/logo/aqivion-logo.png">
+    <link rel="apple-touch-icon" href="images/logo/aqivion-logo.png">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&amp;display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="css/site.css">
+    <link rel="stylesheet" href="css/site.css?v=20261224d">
 </head>
 <body>
 
     <!-- ==================== PRELOADER ==================== -->
     <div class="preloader" id="preloader">
         <div class="preloader__inner">
+            <img src="images/logo/aqivion-logo.png" alt="" class="preloader__logo" width="64" height="64" decoding="async">
             <div class="preloader__bar"></div>
             <span class="preloader__text">AQIVION NOVA TECH</span>
         </div>
@@ -62,6 +63,7 @@
     <header class="navbar" id="navbar">
         <div class="container navbar__inner">
             <a href="index.html" class="navbar__logo">
+                <img src="images/logo/aqivion-logo.png" alt="Logo Aqivion Nova Tech" class="navbar__logo-img" width="32" height="32" decoding="async">
                 <span class="logo-text">AQIVION NOVA TECH</span>
             </a>
             <nav class="navbar__nav" id="navMenu" aria-label="Navigasi utama">
@@ -70,48 +72,15 @@
                 <a href="index.html#tentang" class="nav-link">Tentang</a>
                 <a href="index.html#layanan" class="nav-link">Layanan</a>
                 <a href="portofolio.html" class="nav-link active" aria-current="page">Portofolio</a>
+                <a href="testimoni.html" class="nav-link">Testimoni</a>
                 <a href="index.html#kontak" class="nav-link">Kontak</a>
             </nav>
-            <a href="index.html#kontak" class="navbar__cta">Konsultasi<span class="navbar__cta-extra"> Gratis</span></a>
+            <a href="index.html#kontak" class="navbar__cta">Konsultasi</a>
             <button class="navbar__toggle" id="navToggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navMenu">
                 <span class="toggle-dots" aria-hidden="true"><span></span><span></span><span></span></span>
             </button>
         </div>
     </header>
-
-    <!-- ==================== BOTTOM TAB BAR (MOBILE) ==================== -->
-    <nav class="tabbar" id="tabbar" aria-label="Navigasi cepat bawah">
-        <a href="index.html#beranda" class="tabbar__item">
-            <span class="tabbar__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5h4v5"/></svg>
-            </span>
-            <span class="tabbar__label">Beranda</span>
-        </a>
-        <a href="index.html#tentang" class="tabbar__item">
-            <span class="tabbar__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><path d="M12 7.6v.2"/></svg>
-            </span>
-            <span class="tabbar__label">Tentang</span>
-        </a>
-        <a href="index.html#layanan" class="tabbar__item">
-            <span class="tabbar__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1"/><rect x="13.5" y="3.5" width="7" height="7" rx="1"/><rect x="3.5" y="13.5" width="7" height="7" rx="1"/><rect x="13.5" y="13.5" width="7" height="7" rx="1"/></svg>
-            </span>
-            <span class="tabbar__label">Layanan</span>
-        </a>
-        <a href="portofolio.html" class="tabbar__item is-active" aria-current="page">
-            <span class="tabbar__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7.5" width="18" height="12.5" rx="2"/><path d="M8.5 7.5V6a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v1.5"/><path d="M3 12h18"/></svg>
-            </span>
-            <span class="tabbar__label">Portofolio</span>
-        </a>
-        <a href="index.html#kontak" class="tabbar__item">
-            <span class="tabbar__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.5a7.5 7.5 0 0 1-7.5 7.5H8l-4 3v-4.4A7.5 7.5 0 0 1 3.5 11.5a7.5 7.5 0 0 1 7.5-7.5h2a7.5 7.5 0 0 1 7.5 7.5Z"/></svg>
-            </span>
-            <span class="tabbar__label">Kontak</span>
-        </a>
-    </nav>
 
     <!-- ==================== HERO PORTOFOLIO ==================== -->
     <section class="page-hero" id="portofolio">
@@ -277,7 +246,7 @@
                 <p class="section__subtitle">Ceritakan kebutuhan bisnis Anda. Kami bantu memilih solusi yang paling tepat.</p>
             </div>
             <div class="cta-block__actions">
-                <a href="https://wa.me/6285857643401?text=Halo%2C%20saya%20melihat%20portofolio%20Aqivion%20Nova%20Tech" class="btn btn--primary" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/6285113696004?text=Halo%2C%20saya%20melihat%20portofolio%20Aqivion%20Nova%20Tech" class="btn btn--primary" target="_blank" rel="noopener noreferrer">
                     Chat via WhatsApp
                     <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                         <path d="M3 8h10m0 0l-3-3m3 3l-3 3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -293,6 +262,7 @@
         <div class="container footer__inner">
             <div class="footer__brand">
                 <a href="index.html" class="navbar__logo">
+                    <img src="images/logo/aqivion-logo.png" alt="Logo Aqivion Nova Tech" class="navbar__logo-img" width="32" height="32" decoding="async">
                     <span class="logo-text">AQIVION NOVA TECH</span>
                 </a>
                 <p>Agency kreatif dan solusi digital inovatif untuk transformasi bisnis yang lebih cepat, efisien, dan terukur.</p>
@@ -303,11 +273,12 @@
                 <a href="index.html#tentang">Tentang Kami</a>
                 <a href="index.html#layanan">Layanan</a>
                 <a href="portofolio.html">Portofolio</a>
+                <a href="testimoni.html">Testimoni</a>
                 <a href="index.html#kontak">Kontak</a>
             </div>
             <div class="footer__links">
                 <h4>Layanan</h4>
-                <a href="index.html#layanan">Video Marketing</a>
+                <a href="index.html#layanan">Website Development Custom</a>
                 <a href="index.html#layanan">Website &amp; Landing Page</a>
                 <a href="index.html#layanan">Sistem Digital Custom</a>
                 <a href="index.html#layanan">Aplikasi Kasir / POS</a>
@@ -316,7 +287,7 @@
             <div class="footer__links">
                 <h4>Hubungi Kami</h4>
                 <a href="mailto:aqivionnovatech@gmail.com">aqivionnovatech@gmail.com</a>
-                <a href="https://wa.me/6285857643401?text=Halo%2C%20saya%20ingin%20konsultasi" target="_blank" rel="noopener noreferrer">+62 858-5764-3401</a>
+                <a href="https://wa.me/6285113696004?text=Halo%2C%20saya%20ingin%20konsultasi" target="_blank" rel="noopener noreferrer">+62 851-1369-6004</a>
             </div>
         </div>
         <div class="footer__bottom">
@@ -327,7 +298,7 @@
     </footer>
 
     <!-- ==================== WHATSAPP FAB ==================== -->
-    <a href="https://wa.me/6285857643401?text=Halo%2C%20saya%20tertarik%20dengan%20layanan%20Aqivion%20Nova%20Tech" class="wa-fab" id="waFab" target="_blank" rel="noopener noreferrer" aria-label="Chat via WhatsApp">
+    <a href="https://wa.me/6285113696004?text=Halo%2C%20saya%20tertarik%20dengan%20layanan%20Aqivion%20Nova%20Tech" class="wa-fab" id="waFab" target="_blank" rel="noopener noreferrer" aria-label="Chat via WhatsApp">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
             <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
         </svg>
@@ -337,8 +308,8 @@
     <script src="js/vendor/ScrollTrigger.min.js"></script>
     <script src="js/vendor/lenis.min.js"></script>
 
-    <script src="js/ui.js"></script>
-    <script src="js/motion.js"></script>
+    <script src="js/ui.js?v=20261224b"></script>
+    <script src="js/motion.js?v=20261224b"></script>
     <script src="js/animations.js"></script>
 </body>
 </html>

@@ -5,7 +5,6 @@
     var navMenu = document.getElementById('navMenu');
     var navToggle = document.getElementById('navToggle');
     var navLinks = document.querySelectorAll('.nav-link');
-    var tabItems = document.querySelectorAll('.tabbar__item');
     var activeNavId = null;
     var preloader = document.getElementById('preloader');
     var scrollTopBtn = document.getElementById('scrollTop');
@@ -130,19 +129,6 @@
                 link.classList.add('active');
             } else {
                 link.classList.remove('active');
-            }
-        });
-
-        /* Sinkronkan bottom tab bar dengan section yang sedang dilihat */
-        tabItems.forEach(function (item) {
-            var href = item.getAttribute('href') || '';
-            if (href.charAt(0) !== '#') return;
-            var isActive = href === '#' + currentId;
-            item.classList.toggle('is-active', isActive);
-            if (isActive) {
-                item.setAttribute('aria-current', 'page');
-            } else {
-                item.removeAttribute('aria-current');
             }
         });
 
@@ -363,7 +349,7 @@
                 'Layanan: ' + encodeURIComponent(layanan.value) + '%0A%0A' +
                 'Pesan:%0A' + encodeURIComponent(pesan.value.trim());
 
-            window.open('https://wa.me/6285857643401?text=' + text, '_blank', 'noopener,noreferrer');
+            window.open('https://wa.me/6285113696004?text=' + text, '_blank', 'noopener,noreferrer');
 
             if (formSuccess) formSuccess.hidden = false;
             contactForm.reset();

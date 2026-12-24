@@ -80,6 +80,9 @@
         initialIndicatorSync();
         setTimeout(initialIndicatorSync, 800);
         window.addEventListener('load', initialIndicatorSync);
+        if (document.fonts && document.fonts.ready) {
+            document.fonts.ready.then(initialIndicatorSync);
+        }
     }
 
     /* ---- Parallax depth on scroll ---- */
