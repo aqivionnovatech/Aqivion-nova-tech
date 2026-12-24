@@ -2,9 +2,8 @@
     'use strict';
 
     var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var hasGsap = !!(window.gsap && window.ScrollTrigger);
 
-    /* ---- Lenis smooth scroll ---- */
+    /* ---- Lenis smooth scroll (open source, MIT) ---- */
     if (window.Lenis && !reduceMotion) {
         var lenis = new Lenis({
             duration: 1.1,
@@ -14,24 +13,15 @@
         });
         window.__lenis = lenis;
 
-        if (hasGsap) {
-            gsap.registerPlugin(ScrollTrigger);
-            lenis.on('scroll', ScrollTrigger.update);
-            gsap.ticker.add(function (time) {
-                lenis.raf(time * 1000);
-            });
-            gsap.ticker.lagSmoothing(0);
-        } else {
-            (function raf(time) {
-                lenis.raf(time);
-                requestAnimationFrame(raf);
-            })(0);
-        }
+        (function raf(time) {
+            lenis.raf(time);
+            requestAnimationFrame(raf);
+        })(0);
     }
 
-    if (!hasGsap || reduceMotion) return;
+    if (reduceMotion || !('IntersectionObserver' in window)) return;
 
-    /* ---- Pecah judul per kata ---- */
+    /* ---- Pecah judul per kata (tanpa library, animasi CSS) ---- */
     function splitWords(el) {
         var words = [];
 
@@ -46,7 +36,7 @@
                         frag.appendChild(document.createTextNode(' '));
                     } else {
                         var word = document.createElement('span');
-                        word.className = 'gsap-word';
+                        word.className = 'title-word';
                         word.textContent = part;
                         frag.appendChild(word);
                         words.push(word);
@@ -63,26 +53,25 @@
         return words;
     }
 
+    var titleObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                titleObserver.unobserve(entry.target);
+            }
+        });
+    }, { rootMargin: '0px 0px -12% 0px' });
+
     document.querySelectorAll('.section__title').forEach(function (title) {
         var words = splitWords(title);
         if (!words.length) return;
 
-        gsap.from(words, {
-            opacity: 0,
-            y: 16,
-            duration: 0.55,
-            ease: 'power2.out',
-            stagger: 0.05,
-            scrollTrigger: {
-                trigger: title,
-                start: 'top 88%',
-                once: true
-            }
+        words.forEach(function (word, i) {
+            word.style.setProperty('--word-delay', (i * 55) + 'ms');
         });
-    });
 
-    window.addEventListener('load', function () {
-        ScrollTrigger.refresh();
+        title.classList.add('split-ready');
+        titleObserver.observe(title);
     });
 
 })();

@@ -349,7 +349,13 @@
                 'Layanan: ' + encodeURIComponent(layanan.value) + '%0A%0A' +
                 'Pesan:%0A' + encodeURIComponent(pesan.value.trim());
 
-            window.open('https://wa.me/6285113696004?text=' + text, '_blank', 'noopener,noreferrer');
+            var waUrl = 'https://wa.me/6285113596004?text=' + text;
+            var waWin = window.open(waUrl, '_blank');
+            if (waWin) {
+                waWin.opener = null;
+            } else {
+                window.location.href = waUrl;
+            }
 
             if (formSuccess) formSuccess.hidden = false;
             contactForm.reset();
