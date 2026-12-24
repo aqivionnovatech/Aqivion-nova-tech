@@ -104,7 +104,6 @@
         registerDepth('.hero__stats', 0.02, 10);
         registerDepth('.section__title', 0.035, 12);
         registerDepth('.section__subtitle', 0.02, 8);
-        registerDepth('.team-card__photo img', 0.04, 14);
 
         var depthCards = document.querySelectorAll('.service-card, .advantage-card, .project-card, .team-card, .visual-card, .highlight-item, .partner-card');
         depthCards.forEach(function (el, i) {

@@ -133,8 +133,7 @@ a:focus-visible,.btn:focus-visible,.navbar__toggle:focus-visible,.scroll-top:foc
 .team-card::before{content:'';position:absolute;top:0;left:0;width:12px;height:12px;background:var(--primary);z-index:2}
 .team-card:hover{border-color:var(--primary)}
 .team-card__photo{aspect-ratio:3/4;overflow:hidden;background:var(--surface-soft);flex:0 0 auto}
-.team-card__photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 22%;transition:transform var(--transition-normal)}
-.team-card:hover .team-card__photo img{transform:scale(1.03)}
+.team-card__photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 25%;transform:none}
 .team-card__body{display:flex;flex-direction:column;gap:var(--space-sm);flex:1;padding:var(--space-xl)}
 .team-card__role{align-self:flex-start;padding:4px 10px;background:rgba(118,185,0,0.1);border:1px solid rgba(118,185,0,0.25);border-radius:var(--radius-pill);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;color:var(--ink)}
 .team-card__name{font-size:18px;font-weight:700;line-height:1.35;color:var(--ink);text-wrap:balance}
@@ -363,9 +362,8 @@ html.lenis,html.lenis body{height:auto}
     .testimoni__grid{grid-template-columns:1fr;max-width:520px}
     .testimonial-card{padding:var(--space-xl)}
     .keunggulan__grid{grid-template-columns:1fr}
-    .team__grid{grid-template-columns:1fr;max-width:420px;gap:var(--space-lg)}
-    .team-card__photo{aspect-ratio:4/3}
-    .team-card__photo img{object-position:center 20%}
+    .team__grid{grid-template-columns:1fr;max-width:340px;gap:var(--space-lg)}
+    .team-card__photo{aspect-ratio:3/4}
     .team{margin-top:var(--space-xxl);padding-top:var(--space-xxl)}
     .kontak__grid{grid-template-columns:1fr;gap:var(--space-xl)}
     .contact-form{padding:var(--space-xl)}
@@ -491,7 +489,6 @@ html.lenis,html.lenis body{height:auto}
 
 /* ---- Parallax depth motion ---- */
 .depth-layer{will-change:translate}
-.team-card__photo img{scale:1.08}
 
 /* ---- Reduced motion ---- */
 @media(prefers-reduced-motion:reduce){
